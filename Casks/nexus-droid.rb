@@ -1,8 +1,8 @@
 cask "nexus-droid" do
   arch arm: "arm64"
 
-  version "0.1.2"
-  sha256 "5cf10af4c10024c0911425290bba6aadce1a27b5d0e68180139bdcd76ad7538f"
+  version "0.2.0"
+  sha256 "141a9b19d693d666149f54afc0d960b2483063ff90660f263742ca6e532e8612"
 
   url "https://github.com/DestroyedTeam/NexusDroid/releases/download/v#{version}/Nexus-Droid-v#{version}-#{arch}-macos.zip",
       verified: "github.com/DestroyedTeam/NexusDroid/"
